@@ -22,15 +22,20 @@
             android:focusable="true"
             android:clickable="true"
             android:foreground="@drawable/bg_item_selector"
-            app:cardCornerRadius="0dp"
-            app:cardElevation="0dp"
-            app:cardBackgroundColor="#000000">
+            app:cardCornerRadius="22dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#09040F">
             <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                 <ImageView
                     android:id="@+id/iv_series_banner"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:scaleType="centerCrop" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_syntra_bottom_scrim" />
 
                 <TextView
                     android:id="@+id/tv_series_banner_title"
@@ -76,8 +81,8 @@
                 android:focusable="true"
                 android:clickable="true"
                 android:foreground="@drawable/bg_item_selector"
-                app:cardCornerRadius="0dp"
-                app:cardElevation="0dp"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="8dp"
                 app:cardBackgroundColor="#0D47A1">
                 <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                     <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
@@ -95,8 +100,8 @@
                 android:focusable="true"
                 android:clickable="true"
                 android:foreground="@drawable/bg_item_selector"
-                app:cardCornerRadius="0dp"
-                app:cardElevation="0dp"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="8dp"
                 app:cardBackgroundColor="#FBC02D">
                 <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                     <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
@@ -114,8 +119,8 @@
                 android:focusable="true"
                 android:clickable="true"
                 android:foreground="@drawable/bg_item_selector"
-                app:cardCornerRadius="0dp"
-                app:cardElevation="0dp"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="8dp"
                 app:cardBackgroundColor="#2E7D32">
                 <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                     <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
@@ -133,8 +138,8 @@
                 android:focusable="true"
                 android:clickable="true"
                 android:foreground="@drawable/bg_item_selector"
-                app:cardCornerRadius="0dp"
-                app:cardElevation="0dp"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="8dp"
                 app:cardBackgroundColor="#C62828">
                 <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                     <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
@@ -159,9 +164,9 @@
             android:focusable="true"
             android:clickable="true"
             android:foreground="@drawable/bg_item_selector"
-            app:cardCornerRadius="0dp"
-            app:cardElevation="0dp"
-            app:cardBackgroundColor="#000000">
+            app:cardCornerRadius="22dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#09040F">
             <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                 <ImageView
                     android:id="@+id/iv_series_novelas"
@@ -192,9 +197,9 @@
             android:focusable="true"
             android:clickable="true"
             android:foreground="@drawable/bg_item_selector"
-            app:cardCornerRadius="0dp"
-            app:cardElevation="0dp"
-            app:cardBackgroundColor="#000000">
+            app:cardCornerRadius="22dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#09040F">
             <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
                 <ImageView
                     android:id="@+id/iv_series_globoplay"

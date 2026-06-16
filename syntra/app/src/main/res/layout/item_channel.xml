@@ -5,21 +5,25 @@
     android:orientation="vertical"
     android:focusable="true"
     android:clickable="true"
-    android:background="@drawable/bg_item_selector">
+    android:background="@drawable/bg_item_selector"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="64dp"
         android:orientation="horizontal"
-        android:paddingVertical="12dp"
+        android:paddingVertical="10dp"
         android:paddingHorizontal="16dp"
         android:gravity="center_vertical"
         android:duplicateParentState="true">
 
         <ImageView
             android:id="@+id/iv_channel_logo"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_syntra_icon_button"
+            android:padding="6dp"
             android:scaleType="fitCenter"
             android:src="@android:drawable/ic_menu_report_image" />
 
@@ -27,29 +31,32 @@
             android:id="@+id/tv_channel_number"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:minWidth="25dp"
+            android:layout_marginStart="14dp"
+            android:minWidth="32dp"
             android:gravity="center"
-            android:textColor="@color/white"
-            android:textSize="14sp" />
+            android:textColor="#C084FC"
+            android:textSize="13sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tv_channel_name"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
+            android:layout_marginStart="14dp"
             android:layout_weight="1"
             android:textColor="@color/white"
-            android:textSize="14sp"
+            android:textSize="15sp"
+            android:textStyle="bold"
             android:ellipsize="end"
             android:singleLine="true" />
 
         <ImageView
             android:id="@+id/iv_favorite"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
             android:layout_marginStart="8dp"
-            android:padding="4dp"
+            android:padding="6dp"
+            android:background="@drawable/bg_syntra_icon_button"
             android:src="@android:drawable/btn_star_big_off"
             android:focusable="true"
             android:clickable="true" />
@@ -59,5 +66,5 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="0.5dp"
-        android:background="#33FFFFFF" />
+        android:background="#22FFFFFF" />
 </LinearLayout>

@@ -16,7 +16,7 @@
 
     <LinearLayout
         android:id="@+id/category_container"
-        android:layout_width="112dp"
+        android:layout_width="124dp"
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:gravity="center_horizontal"
@@ -29,77 +29,92 @@
 
         <TextView
             android:id="@+id/tab_live"
-            android:layout_width="88dp"
+            android:layout_width="96dp"
             android:layout_height="82dp"
             android:gravity="center"
+            android:drawableTop="@drawable/ic_syntra_tv"
+            android:drawablePadding="6dp"
             android:text="TV"
             android:textColor="@color/white"
-            android:textSize="18sp"
+            android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
 
         <TextView
             android:id="@+id/tab_movies"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:gravity="center"
+            android:drawableTop="@drawable/ic_syntra_movie"
+            android:drawablePadding="6dp"
             android:text="FILMES"
             android:textColor="@color/white"
             android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
 
         <TextView
             android:id="@+id/tab_series"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:gravity="center"
+            android:drawableTop="@drawable/ic_syntra_series"
+            android:drawablePadding="6dp"
             android:text="SÉRIES"
             android:textColor="@color/white"
             android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
 
         <TextView
             android:id="@+id/tab_highlights"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:gravity="center"
-            android:text="HOME"
+            android:drawableTop="@drawable/ic_syntra_home"
+            android:drawablePadding="6dp"
+            android:text="INÍCIO"
             android:textColor="@color/white"
             android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
 
         <TextView
             android:id="@+id/tab_anime"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:gravity="center"
+            android:drawableTop="@drawable/ic_syntra_anime"
+            android:drawablePadding="6dp"
             android:text="ANIME"
             android:textColor="@color/white"
             android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
 
         <FrameLayout
             android:id="@+id/tab_kids_container"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:clickable="true"
             android:focusable="true"
@@ -118,14 +133,17 @@
 
         <TextView
             android:id="@+id/tab_explore"
-            android:layout_width="88dp"
-            android:layout_height="76dp"
+            android:layout_width="96dp"
+            android:layout_height="82dp"
             android:layout_marginTop="12dp"
             android:gravity="center"
-            android:text="MENU"
+            android:drawableTop="@drawable/ic_syntra_menu"
+            android:drawablePadding="6dp"
+            android:text="MAIS"
             android:textColor="@color/white"
             android:textSize="11sp"
             android:textStyle="bold"
+            android:paddingTop="10dp"
             android:clickable="true"
             android:focusable="true"
             android:background="@drawable/bg_syntra_sidebar_item" />
@@ -167,7 +185,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="10dp"
-                android:text="AVISOS: CONTATO CONOSCO"
+                android:text="SYNTRA • ENTRETENIMENTO"
                 android:textColor="#A855F7"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -207,7 +225,7 @@
     <LinearLayout
         android:id="@+id/syntra_quick_bar"
         android:layout_width="0dp"
-        android:layout_height="96dp"
+        android:layout_height="82dp"
         android:layout_marginStart="20dp"
         android:layout_marginEnd="28dp"
         android:orientation="horizontal"
@@ -219,16 +237,16 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/top_bar">
 
-        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.25" android:gravity="center" android:text="Provedor
-SYNTRA" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.25" android:gravity="center" android:text="SYNTRA
+Premium" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
         <TextView android:layout_width="1dp" android:layout_height="54dp" android:background="#66FFFFFF" />
-        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.25" android:gravity="center" android:text="Fale conosco
-Whats" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.25" android:gravity="center" android:text="Suporte
+WhatsApp" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
         <TextView android:layout_width="1dp" android:layout_height="54dp" android:background="#66FFFFFF" />
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:gravity="center" android:text="Futebol" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" android:focusable="true" android:clickable="true" android:background="@drawable/bg_syntra_quick_item" />
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:gravity="center" android:text="Planos" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" android:focusable="true" android:clickable="true" android:background="@drawable/bg_syntra_quick_item" />
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:gravity="center" android:text="Cliente" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" android:focusable="true" android:clickable="true" android:background="@drawable/bg_syntra_quick_item" />
-        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:gravity="center" android:text="Reload" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" android:focusable="true" android:clickable="true" android:background="@drawable/bg_syntra_quick_item" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:gravity="center" android:text="Atualizar" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" android:focusable="true" android:clickable="true" android:background="@drawable/bg_syntra_quick_item" />
     </LinearLayout>
 
     <FrameLayout
