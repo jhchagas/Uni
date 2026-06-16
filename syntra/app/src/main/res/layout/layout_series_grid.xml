@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/series_grid"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp"
+    android:visibility="gone">
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:orientation="vertical">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_series_banner"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2.8"
+            android:layout_margin="1dp"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="@drawable/bg_item_selector"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#000000">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView
+                    android:id="@+id/iv_series_banner"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/tv_series_banner_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical|left"
+                    android:layout_marginStart="32dp"
+                    android:layout_marginEnd="120dp"
+                    android:text="NETFLIX SERIES"
+                    android:textColor="@color/white"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="4" />
+                <LinearLayout
+                    android:id="@+id/series_banner_dots"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|right"
+                    android:layout_margin="20dp"
+                    android:orientation="horizontal"
+                    android:alpha="0.8">
+                    <View android:id="@+id/series_dot0" android:layout_width="16dp" android:layout_height="8dp" android:layout_margin="3dp" android:background="@drawable/bg_dot_active" />
+                    <View android:id="@+id/series_dot1" android:layout_width="8dp" android:layout_height="8dp" android:layout_margin="3dp" android:background="@drawable/bg_dot_inactive" />
+                    <View android:id="@+id/series_dot2" android:layout_width="8dp" android:layout_height="8dp" android:layout_margin="3dp" android:background="@drawable/bg_dot_inactive" />
+                </LinearLayout>
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_series_genre"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="1dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:foreground="@drawable/bg_item_selector"
+                app:cardCornerRadius="0dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#0D47A1">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_margin="8dp" android:src="@android:drawable/ic_menu_sort_by_size" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="12dp" android:text="Categorias" android:textColor="@color/white" android:textSize="14sp" android:textStyle="bold" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_series_national"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="1dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:foreground="@drawable/bg_item_selector"
+                app:cardCornerRadius="0dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#FBC02D">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_margin="8dp" android:src="@android:drawable/btn_star_big_on" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="12dp" android:text="Novelas" android:textColor="@color/white" android:textSize="14sp" android:textStyle="bold" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_series_air"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="1dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:foreground="@drawable/bg_item_selector"
+                app:cardCornerRadius="0dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#2E7D32">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_margin="8dp" android:src="@android:drawable/ic_menu_today" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="12dp" android:text="Netflix" android:textColor="@color/white" android:textSize="14sp" android:textStyle="bold" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btn_series_top"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="1dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:foreground="@drawable/bg_item_selector"
+                app:cardCornerRadius="0dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#C62828">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_main" android:scaleType="centerCrop" android:alpha="0.2" />
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:layout_margin="8dp" android:src="@android:drawable/ic_menu_view" app:tint="@color/white" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="12dp" android:text="Doramas" android:textColor="@color/white" android:textSize="14sp" android:textStyle="bold" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_series_novelas"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="1dp"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="@drawable/bg_item_selector"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#000000">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView
+                    android:id="@+id/iv_series_novelas"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/tv_series_novelas_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:background="#AA000000"
+                    android:padding="12dp"
+                    android:text="Novelas"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:maxLines="3"
+                    android:ellipsize="end" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_series_globoplay"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="1dp"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="@drawable/bg_item_selector"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#000000">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView
+                    android:id="@+id/iv_series_globoplay"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/tv_series_globoplay_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:background="#AA000000"
+                    android:padding="12dp"
+                    android:text="GloboPlay"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:maxLines="3"
+                    android:ellipsize="end" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+</LinearLayout>

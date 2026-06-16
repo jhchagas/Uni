@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:use_controller="false" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/overlay_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:background="#44000000">
+        <LinearLayout
+            android:id="@+id/sidebar_menu"
+            android:layout_width="120dp"
+            android:layout_height="match_parent"
+            android:background="#CC111111"
+            android:orientation="vertical"
+            android:paddingTop="40dp"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <TextView
+                android:id="@+id/btn_full_search"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Search"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="8dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:background="@drawable/bg_item_selector" />
+
+            <TextView
+                android:id="@+id/btn_full_favorites"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Favorites"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:drawableStart="@android:drawable/btn_star"
+                android:drawablePadding="8dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:background="@drawable/bg_item_selector" />
+
+            <TextView
+                android:id="@+id/menu_channel_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#8A2BE2"
+                android:padding="12dp"
+                android:text="Channel List"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:drawableStart="@android:drawable/ic_menu_agenda"
+                android:drawablePadding="8dp"
+                android:focusable="true"
+                android:clickable="true" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_full_categories"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="16dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="280dp"
+            android:layout_height="match_parent"
+            android:background="#CC222222"
+            android:orientation="vertical"
+            app:layout_constraintStart_toEndOf="@id/sidebar_menu">
+
+            <TextView
+                android:id="@+id/tv_category_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Channel List"
+                android:textColor="#BDBDBD"
+                android:textSize="14sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_full_channels"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_full_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="08:57"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="16dp"
+                android:src="@android:drawable/ic_menu_upload"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/tv_full_speed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="741KB/S"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

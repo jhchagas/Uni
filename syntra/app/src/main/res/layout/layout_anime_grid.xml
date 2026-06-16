@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/anime_grid"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="48dp"
+    android:paddingVertical="4dp"
+    android:orientation="horizontal"
+    android:visibility="gone">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_anime1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_margin="1dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:foreground="@drawable/bg_item_selector"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#000000">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/iv_anime1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <TextView android:id="@+id/tv_anime1_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="#99000000" android:gravity="center" android:padding="4dp" android:textColor="@color/white" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_anime2"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_margin="1dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:foreground="@drawable/bg_item_selector"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#000000">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/iv_anime2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <TextView android:id="@+id/tv_anime2_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="#99000000" android:gravity="center" android:padding="4dp" android:textColor="@color/white" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_anime3"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_margin="1dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:foreground="@drawable/bg_item_selector"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#000000">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/iv_anime3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <TextView android:id="@+id/tv_anime3_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="#99000000" android:gravity="center" android:padding="4dp" android:textColor="@color/white" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_anime4"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_margin="1dp"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="@drawable/bg_item_selector"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#000000">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@+id/iv_anime4" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <TextView android:id="@+id/tv_anime4_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="#99000000" android:gravity="center" android:padding="4dp" android:textColor="@color/white" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_anime5"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_margin="1dp"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="@drawable/bg_item_selector"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#000000">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@+id/iv_anime5" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <TextView android:id="@+id/tv_anime5_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="#99000000" android:gravity="center" android:padding="4dp" android:textColor="@color/white" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</LinearLayout>

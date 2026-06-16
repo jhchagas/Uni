@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tv_season_name"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp"
+    android:text="1-20"
+    android:textColor="@color/white"
+    android:textSize="16sp"
+    android:textStyle="normal"
+    android:focusable="true"
+    android:clickable="true"
+    android:background="@drawable/bg_item_selector" />

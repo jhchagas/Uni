@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main">
+    <LinearLayout
+        android:id="@+id/left_panel"
+        android:layout_width="350dp"
+        android:layout_height="match_parent"
+        android:background="#44000000"
+        android:orientation="vertical"
+        android:padding="24dp"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Search for movies, series or directors."
+            android:paddingHorizontal="12dp"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:textColorHint="#88FFFFFF"
+            android:textSize="14sp" />
+        <GridLayout
+            android:id="@+id/keyboard_grid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:columnCount="7">
+            <TextView style="@style/KeyBtn" android:text="123" />
+            <ImageView style="@style/KeyIconBtn" android:src="@android:drawable/ic_menu_delete" />
+            <ImageView style="@style/KeyIconBtn" android:src="@android:drawable/ic_input_delete" />
+            <TextView style="@style/KeyBtn" android:layout_columnSpan="4" android:text="Search" android:id="@+id/btn_key_search" />
+            <TextView style="@style/KeyBtn" android:text="A" />
+            <TextView style="@style/KeyBtn" android:text="B" />
+            <TextView style="@style/KeyBtn" android:text="C" />
+            <TextView style="@style/KeyBtn" android:text="D" />
+            <TextView style="@style/KeyBtn" android:text="E" />
+            <TextView style="@style/KeyBtn" android:text="F" />
+            <TextView style="@style/KeyBtn" android:text="G" />
+            <TextView style="@style/KeyBtn" android:text="H" />
+            <TextView style="@style/KeyBtn" android:text="I" />
+            <TextView style="@style/KeyBtn" android:text="J" />
+            <TextView style="@style/KeyBtn" android:text="K" />
+            <TextView style="@style/KeyBtn" android:text="L" />
+            <TextView style="@style/KeyBtn" android:text="M" />
+            <TextView style="@style/KeyBtn" android:text="N" />
+            <TextView style="@style/KeyBtn" android:text="O" />
+            <TextView style="@style/KeyBtn" android:text="P" />
+            <TextView style="@style/KeyBtn" android:text="Q" />
+            <TextView style="@style/KeyBtn" android:text="R" />
+            <TextView style="@style/KeyBtn" android:text="S" />
+            <TextView style="@style/KeyBtn" android:text="T" />
+            <TextView style="@style/KeyBtn" android:text="U" />
+            <TextView style="@style/KeyBtn" android:text="V" />
+            <TextView style="@style/KeyBtn" android:text="W" />
+            <TextView style="@style/KeyBtn" android:text="X" />
+            <TextView style="@style/KeyBtn" android:text="Y" />
+            <TextView style="@style/KeyBtn" android:text="Z" />
+            <TextView style="@style/KeyBtn" android:layout_columnSpan="2" android:text="___" android:id="@+id/btn_key_space" />
+
+        </GridLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/btn_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_item_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Feedback"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:padding="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/left_panel">
+
+        <TextView
+            android:id="@+id/tv_search_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Popular search"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/btn_refresh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/bg_item_selector"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:text="Refresh"
+            android:textColor="#BDBDBD"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/tv_search_header"
+            app:layout_constraintStart_toEndOf="@id/tv_search_header"
+            app:layout_constraintTop_toTopOf="@id/tv_search_header" />
+
+        <TextView
+            android:id="@+id/tv_total_results"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total: 0"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="@id/tv_search_header"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_search_header" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_search_results"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_search_header" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
